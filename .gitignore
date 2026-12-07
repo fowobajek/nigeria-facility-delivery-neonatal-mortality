@@ -1,0 +1,26 @@
+# Track only the release files listed below.
+*
+!/.gitignore
+!/R/
+!/R/extensions/
+!/config/
+!/tests/
+!/README.md
+!/run.R
+!/config/source_fields.csv
+!/tests/test_benchmark.R
+!/tests/test_primary.R
+!/R/helpers.R
+!/R/births.R
+!/R/models.R
+!/R/reporting.R
+!/R/06_diagrams.R
+!/R/11_sap7_inputs.R
+!/R/11_sap7_safeguards.R
+!/R/14_sap7_review.R
+!/R/14_sap7_secondary.R
+!/R/extensions/causal_policy.R
+!/R/extensions/causal_imputation.R
+!/R/extensions/parametric_gcomp.R
+!/R/sap07_causal.R
+!/R/input.R
